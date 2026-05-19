@@ -2,11 +2,6 @@
 
 Software Architect | Technical Lead | Software Engineer | .NET | Azure | Python | Java | DevOps
 
-**@marcosjimenez** · 7 repos · 14 stars · 8 followers
-
-### About Me
-> 7 repos · 14 stars · 8 followers · from Spain
-
 ### My articles on LinkedIn
 > * **Prompt Engineering**: [Using AI for Software Development](https://www.linkedin.com/posts/jmjimenezmontes_usando-ia-para-el-desarrollo-de-software-ugcPost-7295426253623328768-4KCw?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAawvVwBK8fU1xetR9YIc9ymLnuxMoCSrPI) | [Advanced Prompting for Software Development](https://www.linkedin.com/posts/jmjimenezmontes_una-peque%C3%B1a-gu%C3%ADa-para-crear-prompts-complejos-ugcPost-7298618691963813888-JxXq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAawvVwBK8fU1xetR9YIc9ymLnuxMoCSrPI)
 > * **pCompiler Articles**: [Introduction](https://www.linkedin.com/posts/jmjimenezmontes_github-marcosjimenezpcompiler-a-prompt-activity-7431593728164745216-VMHl?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAawvVwBK8fU1xetR9YIc9ymLnuxMoCSrPI) | [Context Engineering/DevOps](https://www.linkedin.com/posts/jmjimenezmontes_github-marcosjimenezpcompiler-a-declarative-activity-7431956085219004416-mvHS?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAawvVwBK8fU1xetR9YIc9ymLnuxMoCSrPI) | [Jinga2 advanced templating](https://www.linkedin.com/posts/jmjimenezmontes_github-marcosjimenezpcompiler-a-declarative-activity-7432680825688784896-plbL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAawvVwBK8fU1xetR9YIc9ymLnuxMoCSrPI) | [$$ Cost Analyzing $$](https://www.linkedin.com/posts/jmjimenezmontes_y-ahora-con-la-ia-esto-cu%C3%A1nto-cuesta-seguro-activity-7438112889372180480-VoqC?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAawvVwBK8fU1xetR9YIc9ymLnuxMoCSrPI)
